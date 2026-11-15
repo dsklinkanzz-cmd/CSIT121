@@ -1,0 +1,109 @@
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    border: 2px solid #000000;
+    padding: 20px;
+    background-color: white;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 50px;
+    padding: 10px;
+    background-color: hsl(203, 15%, 39%);
+    background-image: url('images/background-image.jpg');
+    box-sizing: border-box;
+    color: #202020; 
+}
+nav {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.imgformat img{
+    width: 200px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+#Center {
+    text-align: center;
+}
+
+.imgsource {
+    font-size: 12px;
+    text-align: center;
+    display: block;
+    margin-top: 5px;
+    color: #0d0dda;
+}
+
+#reference {
+    font-size: 12px;
+    text-align: center;
+    display: block;
+    margin-top: 5px;
+    color: #0d0dda;
+}
+
+.imgdescription {
+    font-size: 12px;
+}
+
+P {
+    font-size: 16px;
+}
+
+a{
+    color: #fdfdff;
+    text-decoration: underline;
+}
+
+#Signature {
+    font-weight: bold;
+    text-align: center;
+    color: rgba(155, 9, 9, 0.829);
+    font-size: 12px;
+}
+
+
+/* Interactive menu */
+
+.overlay {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.9);
+    overflow-x: hidden;
+    transition: 0.5s;
+}
+
+.overlay-content {
+    position: relative;
+    top: 25%;
+    width: 100%;
+    text-align: center;
+}
+
+.overlay a {
+    padding: 8px;
+    text-decoration: none;
+    font-size: 36px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+}
+
+.overlay a:hover {
+    color: #f1f1f1;
+}
+
+.overlay .closebtn {
+    position: absolute;
+    top: 20px;
+    right: 45px;
+    font-size: 40px;
+}

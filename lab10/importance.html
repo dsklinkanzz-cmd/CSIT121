@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Lab 10</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Web Authentication</h1>
+        </header>
+<nav>
+    <div id="myNav" class="overlay">
+        <button class="closebtn" onclick="closeNav()" aria-label="Close menu">&times;</button>
+
+        <div class="overlay-content">
+            <a href="index.html">What is WebAuthn?</a>
+            <a href="importance.html">Why is it important?</a>
+            <a href="examples.html">How is it used?</a>
+            <a href="sources.html">Sources</a>
+        </div>
+    </div>
+
+    <button onclick="openNav()">&#9776; Open Menu</button>
+</nav>
+<hr>
+
+<main>
+    <h2>Why is WebAuthn Important?</h2>
+    <p>The regular passwords that we use on daily basis are not secure enough to protect accounts.
+        The reason is how vulnerable they are to attacks. Common technologies are so convenient that they
+        store our passwords in plain text for us, which makes it easy for hackers to steal them. Phishing attacks and
+        reusing passwords are also common ways for hackers to gain access to accounts. 
+        Web Authentication addresses these problems by providing a more secure way to authenticate users
+        through cryptographic keys.
+    <h2 class="Title">Key Benefits of WebAuthn</h2>
+
+<section class="Authenticators">
+    <img src="images/Improved_Security.png" alt="Better Security" width="300" height="200">
+
+    <div>
+        <h3>Improved Security</h3>
+        <p>As Web Authn doesn't rely on traditional passwords, it is less vulnerable to traditional password attacks
+            such as phishing, credential stuffing, and brute force attacks. Additionally, as the secret keys
+            are stored in the user's device, not on the server, any attack to the server won't leak it either. This is the power of 
+public key cryptography, which is the basis of WebAuthn.</p>
+    </div>
+</section>
+    
+
+<section class="Authenticators">
+    <img src="images/Enhanced_Privacy.png" alt="Enhanced Privacy" width="300" height="200">
+
+    <div>
+        <h3>Enhanced Privacy</h3>
+        <p>As the authentication methods are unique in a sense, they do not rely on shared secrets or personal information 
+            that could be intercepted or misused. Authentication like fingerprints or facial recognition is processed locally instead
+        of being sent to the server. This helps protect users' identities and reduces the exposure of sensitive information.</p>
+    </div>
+</section>
+
+
+<section class="Authenticators">
+    <img src="images/Better_User_Experience.png" alt="Better User Experience" width="300" height="200">
+
+    <div>
+        <h3>Better User Experience</h3>
+        <p>Naturally due to all the security enhancements you would think it would make the user experience harder
+            or more complicated, but it actually does the opposite. At the end of the day, users
+            are using familiar and quick methods, unlocking devices with facial recognition or fingerprints is not 
+            a long or complicated process. This provides  faster and user-friendly authentication experience
+            while maintaing a good level of security.
+        </p>
+    </div>
+
+
+
+
+
+</main>
+
+<footer>
+    <p id="Signature">2026 Jonas Gomez, CSIT 121</p>
+</footer>
+
+<!-- JAVASCRIPT FROM LAB 08 BELOW HERE -->
+<script>
+function openNav() {
+    document.getElementById("myNav").style.width = "100%";
+}
+
+function closeNav() {
+    document.getElementById("myNav").style.width = "0%";
+}
+
+</script>
+    </body>
+</html>

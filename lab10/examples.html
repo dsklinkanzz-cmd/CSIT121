@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Lab 10</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Web Authentication</h1>
+        </header>
+<nav>
+    <div id="myNav" class="overlay">
+        <button class="closebtn" onclick="closeNav()" aria-label="Close menu">&times;</button>
+
+        <div class="overlay-content">
+            <a href="index.html">What is WebAuthn?</a>
+            <a href="importance.html">Why is it important?</a>
+            <a href="examples.html">How is it used?</a>
+            <a href="sources.html">Sources</a>
+        </div>
+    </div>
+
+    <button onclick="openNav()">&#9776; Open Menu</button>
+</nav>
+<main>
+<hr>
+
+    <h2>How is WebAuthn Used?</h2>
+    <p>Nowadays most of the companies are implementing mandatory or suggested WebAuthn authentication methods to their users.
+        The advantages that come with it not only to the users but also to the companies are very beneficial. The main reason is that it is a more secure way to authenticate users, which reduces the risk of data breaches and account takeovers.
+        <u>I personally use WebAuthn</I></u> everyday, my iPhone is being unlocked with Face ID and my MacBook is being unlocked with Touch ID. I also use passkeys to log in to my Google account. 
+
+        <br>
+        <br>
+        <br>
+        <br>
+        <h2>Common WebAuthn Authentication Methods</h2>
+        <ul>
+            <li>Apple Face ID</li>
+            <li>Apple Touch ID</li>
+            <li>Windows Hello</li>
+            <li>Passkeys on Android and iOS devices</li>
+            <li>Roaming Authenticators (like USB keys)</li>
+
+            <h2>Common Misconceptions of WebAuthn</h2>
+            <li class="misconception">Email verification codes</li>
+            <li class="misconception">SMS verification codes</li>
+            <li class="misconception">Google/Microsoft Authenticators</li>
+        </ul>
+        <p>People confuse quite often WebAuthn with other authentication methods,
+            but WebAuthn is a more secure way to authenticate users, those traditional methods
+            like SMS verification codes are not considered WebAuthn as they don't use 
+            public-key cryptography.
+        </p>
+    <br>
+    <br>
+    <br>
+    <br>
+        <h2> Implementation of WebAuthn </h2>
+        <p>The way WebAuthn is implemented into websites is through the Web Authentication API.
+            An API (Application Programming Interface) is a group of connections that allows different
+            software applications to communicate with each other. This is the reason why an API is an essential part
+            of the WebAuthn implementation into websites. Developers use various API methods for registering and authenticating
+            users, and the web browser is the middleman negotiating whether the user should be allowed to enter or not.
+        </p>
+    <br>
+    <br>
+    <br>
+        <h2>Real-World Examples of WebAuthn</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Company</th>
+            <th>Implementation</th>
+            <th>Authentication Methods</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>Microsoft
+                <img src="images/Microsoft_Logo.png" alt="Microsoft Logo" width="50" height="50">
+            </td>
+            <td>Passwordless account authentication</td>
+            <td>Windows Hello, passkeys</td>
+        </tr>
+        <tr>
+            <td>Google
+                <img src="images/Google_Logo.png" alt="Google Logo" width="70" height="50">
+            </td>
+            <td>Passwordless account authentication</td>
+            <td>Security keys, passkeys, Android devices</td>
+        </tr>
+        <tr>
+            <td>Apple
+                <br>
+                <img src="images/Apple_Logo.png" alt="Apple Logo" width="50" height="50">
+            </td>
+            <td>Passwordless account authentication</td>
+            <td>Face ID, Touch ID, passkeys</td>
+        </tr>
+    </tbody>
+</table>
+</main>
+<footer>
+    <p id="Signature">2026 Jonas Gomez, CSIT 121</p>
+</footer>
+
+<!-- JAVASCRIPT FROM LAB 08 BELOW HERE -->
+<script>
+function openNav() {
+    document.getElementById("myNav").style.width = "100%";
+}
+
+function closeNav() {
+    document.getElementById("myNav").style.width = "0%";
+}
+
+</script>
+    </body>
+</html>

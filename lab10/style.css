@@ -1,0 +1,132 @@
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: #fafafa; 
+    margin: 50px;
+    padding: 10px;
+    background-color: #101827;
+    background-image: url('images/Background_image.png');
+    box-sizing: border-box;
+}
+
+nav {
+    text-align: center;
+}
+
+button:hover {
+    background-color: #0a4494;
+}
+
+h2 {
+    color: #ffffff;
+    font-size: 20px;
+}
+
+main p{
+text-align: justify;
+}
+
+.Authenticators {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.Title {
+font-size: 26px;
+font-family: Elephant;
+margin-top: 80px;
+margin-bottom: 10px;
+}
+
+Div {
+    line-height: 1.5;
+    text-align: left;
+}
+
+table {
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid white;
+    margin: 0px;
+    padding: 15px;
+}
+
+th {
+    background-color: #0a4494;
+}
+
+main ul {
+    text-align: left;
+    width: fit-content;
+    margin: 20px auto;
+    line-height: 1.8;
+}
+.misconception {
+color: #da0f0f;
+}
+
+.Sources {
+    color: #ffffff;
+}
+.Sources:hover {
+color:#01189c
+}
+
+.SourcesPage ul {
+    text-align: left;
+    width: 320px;
+    max-width: 320px;
+    margin: 20px auto;
+    line-height: 1.8;
+}
+
+/* Interactive menu */
+
+.overlay {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.9);
+    overflow-x: hidden;
+    transition: 0.5s;
+}
+
+.overlay-content {
+    position: relative;
+    top: 25%;
+    width: 100%;
+    text-align: center;
+}
+
+.overlay a {
+    padding: 8px;
+    text-decoration: none;
+    font-size: 36px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+}
+
+.overlay a:hover {
+    color: #f1f1f1;
+}
+
+.overlay .closebtn {
+    position: absolute;
+    top: 20px;
+    right: 45px;
+    font-size: 40px;
+}

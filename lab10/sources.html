@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Lab 10</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Web Authentication</h1>
+        </header>
+<nav>
+    <div id="myNav" class="overlay">
+        <button class="closebtn" onclick="closeNav()" aria-label="Close menu">&times;</button>
+
+        <div class="overlay-content">
+            <a href="index.html">What is WebAuthn?</a>
+            <a href="importance.html">Why is it important?</a>
+            <a href="examples.html">How is it used?</a>
+            <a href="sources.html">Sources</a>
+        </div>
+    </div>
+
+    <button onclick="openNav()">&#9776; Open Menu</button>
+</nav>
+<hr>
+<h2 class="Title"> Sources and References </h2>
+<main class="SourcesPage">
+    <h3>Official W3C Documentation</h3>
+    <ul>
+        <li><a class="Sources" href="https://www.w3.org/TR/webauthn-1/" target="_blank" rel="noopener noreferrer">Web Authentication - Level 1</a></li>
+        <li><a class="Sources" href="https://www.w3.org/TR/webauthn-2/" target="_blank" rel="noopener noreferrer">Web Authentication - Level 2</a></li>
+        <li><a class="Sources" href="https://www.w3.org/TR/webauthn-3/" target="_blank" rel="noopener noreferrer">Web Authentication - Level 3</a></li>
+    </ul>
+    <br>
+    <br>
+<h3>Additional Resources</h3>
+    <ul>
+        <li><a class="Sources" href="https://www.yubico.com/authentication-standards/webauthn/" target="_blank" rel="noopener noreferrer">Yuibico - Web Authentication</a></li>
+        <li><a class="Sources" href="https://medium.com/@ProSunnySharma/web-authentication-types-a-practical-guide-3ffd5c94b785" target="_blank" rel="noopener noreferrer">Web Authentication Types: A Practical Guide</a></li>
+    </ul>
+    <br>
+    <br>
+<h3>Real-World Implementations</h3>
+    <ul>
+        <li><a class="Sources" href="https://support.microsoft.com/en-us/accounts-billing/security/create-save-passkey" target="_blank" rel="noopener noreferrer">Microsoft authentications</a></li>
+        <li><a class="Sources" href="https://support.google.com/accounts/answer/13548313?hl=en&utm_source=chatgpt.com&ai1hc=1" target="_blank" rel="noopener noreferrer">Google authentications</a></li>
+        <li><a class="Sources" href="https://support.apple.com/en-us/102660" target="_blank" rel="noopener noreferrer">Apple authentications</a></li>
+    </ul>
+</main>
+
+
+<footer>
+    <p id="Signature">2026 Jonas Gomez, CSIT 121</p>
+</footer>
+
+
+<!-- JAVASCRIPT FROM LAB 08 BELOW HERE -->
+<script>
+function openNav() {
+    document.getElementById("myNav").style.width = "100%";
+}
+
+function closeNav() {
+    document.getElementById("myNav").style.width = "0%";
+}
+
+</script>
+    </body>
+</html>

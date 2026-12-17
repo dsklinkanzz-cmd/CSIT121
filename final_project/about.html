@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>My Portfolio</h1>
+        </header>
+<nav>
+    <div id="myNav" class="overlay">
+        <button class="closebtn" onclick="closeNav()" aria-label="Close menu">&times;</button>
+
+        <div class="overlay-content">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="labs.html">My Labs</a>
+            <a href="reflection.html">Lessons Learned</a>
+        </div>
+    </div>
+
+    <button class="MenuButton" onclick="openNav()">&#9776; Open Menu</button>
+</nav>
+
+<hr>
+<main>
+<div class="AboutmeFlex">
+
+                <img src="images/Me_Image.png"
+            alt="A photo of me, Jonas Gomez.">
+
+    <div>
+    <h2 class="Title">About Me</h2>
+<p>Hello! My name is Jonas Gomez, and I am a student at the Community College of Baltimore County.</p>
+
+<p>I am 23 years old, and I am passionate about technology. I am not particularly good at the creative side of things, but I am very good at the technical side. I wanted to start discovering my creative side and learn how to make websites and web applications.</p>
+
+<p>I work as an Information Technology helpdesk and billing, remotely at a company in New York City, where I have been working for over four years. In order to strengthen and expand my career, I am majoring in Information Technology at CCBC.</p>
+
+<p>My hobbies include playing video games, improving my skills, being productive, becoming wiser, and enjoying this journey called life.</p>
+
+<p>I was born and raised in the Dominican Republic. At around 19 years old, I moved to the USA for better opportunities. Since then, I have become a completely independent adult, figured things out on my own, and learned countless things about this country and how it operates.</p>
+
+    </div>
+<br>
+
+
+
+
+</main>
+
+<footer class="footer">
+    <p id="Signature">2026 Jonas Gomez, CSIT 121</p>
+</footer>
+
+<!-- JAVASCRIPT-->
+<script>
+function openNav() {
+    document.getElementById("myNav").style.width = "100%";
+}
+
+function closeNav() {
+    document.getElementById("myNav").style.width = "0%";
+}
+
+</script>
+    </body>
+</html>

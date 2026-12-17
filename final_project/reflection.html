@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>My Portfolio</h1>
+        </header>
+<nav>
+    <div id="myNav" class="overlay">
+        <button class="closebtn" onclick="closeNav()" aria-label="Close menu">&times;</button>
+
+        <div class="overlay-content">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="labs.html">My Labs</a>
+            <a href="reflection.html">Lessons Learned</a>
+        </div>
+    </div>
+
+    <button class="MenuButton" onclick="openNav()">&#9776; Open Menu</button>
+</nav>
+
+<hr>
+<main>
+
+    
+<section class="Reflection">
+<h2 class="LabsTitleR">Lessons Learned</h2>
+<h2>My love for Flexbox</h2>
+<p>If there is one thing I really enjoyed learning on this course, it was Flexbox!</p>
+<p>At first, positioning elements on my labs was somewhat confusing to me, but once I got
+    the hang of Flexbox, it all made much more sense. I love how easily I can organize, align, and spread
+    the elements without making everything complicated, and I just love how it looks!!</p>
+
+<h3>If I were to compare my before and after the course, it would be like the following:</h3>
+<h2 class="Center">My Learning Progress</h2>
+
+<table class="KnowledgeComparison">
+    <tr>
+        <th>Language</th>
+        <th>Before the Course</th>
+        <th>After the Course</th>
+    </tr>
+    <tr>
+        <td>HTML</td>
+        <td>Basic knowledge</td>
+        <td>Semantic and structured HTML</td>
+    </tr>
+    <tr>
+        <td>CSS</td>
+        <td>Basic styling</td>
+        <td>Flexbox and broader styling</td>
+    </tr>
+    <tr>
+        <td>JavaScript</td>
+        <td>No experience</td>
+        <td>Interactive elements</td>
+    </tr>
+    <tr>
+        <td>XML</td>
+        <td>No experience</td>
+        <td>Structured data</td>
+    </tr>
+</table>
+
+
+<p>During the creation of this portfolio, my biggest challenge was to find a design that I could keep consistent
+    throughout all pages. I spent 50% of the development time finding and testing colors and backgrounds. But once I found it, it made the construction smoother. I am really proud of how much I improved throughout the course, especially
+when adding all the previous labs and explaining the achievement of each one.</p>
+<p>While testing my website on different screen sizes, I had to make plenty of adjustments to the CSS for the media. I 
+    made different @media sizes in the CSS to keep the structure better, and it made me understand better how to make content
+    more compatible with all sizes.
+</p>
+</section>
+
+
+
+
+
+
+
+<br>
+<br>
+<hr>
+<section class="Portfolio">
+<h2>In case you want to go back</h2>
+
+<div class="Portfolioflex">
+    <div class="PortfolioItem">
+        <h3>About Me</h3>
+        <p>Click to learn more about me!</p>
+        <a href="about.html">&#9776;</a>
+    </div>
+
+    <div class="PortfolioItem">
+        <h3>My Labs</h3>
+        <p>Click to explore my labs and projects completed during the CSIT121 course.</p>
+        <a href="labs.html">&#9776;</a>
+    </div>
+
+    <div class="PortfolioItem">
+        <h3>Lessons Learned</h3>
+        <p>Click to read about the lessons I've learned throughout the CSIT121 course.</p>
+        <a href="reflection.html">&#9776;</a>
+    </div>
+
+</div>
+
+</section>
+
+</main>
+
+<footer class="footer">
+    <p id="Signature">2026 Jonas Gomez, CSIT 121</p>
+</footer>
+
+<!-- JAVASCRIPT-->
+<script>
+function openNav() {
+    document.getElementById("myNav").style.width = "100%";
+}
+
+function closeNav() {
+    document.getElementById("myNav").style.width = "0%";
+}
+
+</script>
+    </body>
+</html>

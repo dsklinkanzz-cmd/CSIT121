@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>My Portfolio</h1>
+        </header>
+<nav>
+    <div id="myNav" class="overlay">
+        <button class="closebtn" onclick="closeNav()" aria-label="Close menu">&times;</button>
+
+        <div class="overlay-content">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="labs.html">My Labs</a>
+            <a href="reflection.html">Lessons Learned</a>
+        </div>
+    </div>
+    <button class="MenuButton" onclick="openNav()">&#9776; Open Menu</button>
+</nav>
+
+<main>
+<section class="Welcome">
+    <h2>Welcome to My Portfolio</h2>
+    <p>Hello, I'm Jonas Gomez, a student in CSIT 121. This is my personal portfolio website where I will be showcasing my projects and learning experiences.</p>
+</section>
+
+<div class="Skillsflex">
+    <div>
+    <p>In the CSIT121 course I have learned and developed many skills integrated progressively into many
+        different projects, from simple HTML and CSS to integrating third-party javascript libraries.</p>
+    <h3>Skills Developed:</h3>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Responsive Web Design</li>
+        <li>Web Accessibility</li>
+             </ul>
+          </div>
+            <img src="images/vscode.png"
+            alt="Visual Studio Code displaying my web development projects">
+    </div>
+
+
+
+    
+<br>
+<br>
+<hr>
+<section class="Portfolio">
+<h2>Explore my Portfolio!</h2>
+
+<div class="Portfolioflex">
+    <div class="PortfolioItem">
+        <h3>About Me</h3>
+        <p>Click to learn more about me!</p>
+        <a href="about.html">&#9776;</a>
+    </div>
+
+    <div class="PortfolioItem">
+        <h3>My Labs</h3>
+        <p>Click to explore my labs and projects completed during the CSIT121 course.</p>
+        <a href="labs.html">&#9776;</a>
+    </div>
+
+    <div class="PortfolioItem">
+        <h3>Lessons Learned</h3>
+        <p>Click to read about the lessons I've learned throughout the CSIT121 course.</p>
+        <a href="reflection.html">&#9776;</a>
+    </div>
+
+</div>
+
+</section>
+
+</main>
+
+<footer class="footer">
+    <p id="Signature">2026 Jonas Gomez, CSIT 121</p>
+</footer>
+
+<!-- JAVASCRIPT-->
+<script>
+function openNav() {
+    document.getElementById("myNav").style.width = "100%";
+}
+
+function closeNav() {
+    document.getElementById("myNav").style.width = "0%";
+}
+
+</script>
+    </body>
+</html>
